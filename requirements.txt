@@ -1,0 +1,11 @@
+numpy<2
+protobuf==4.25.3
+mediapipe==0.10.14
+tensorflow==2.16.2
+jax==0.4.30
+jaxlib==0.4.30
+opencv-contrib-python==4.11.0.86
+scikit-learn
+fastapi
+uvicorn
+python-multipart
